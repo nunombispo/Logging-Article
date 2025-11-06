@@ -1,0 +1,27 @@
+2025-11-04 08:55:16,582 - INFO - Log message 78
+2025-11-04 08:55:16,585 - INFO - Log message 79
+2025-11-04 08:55:16,585 - INFO - Log message 80
+2025-11-04 08:55:16,585 - INFO - Log message 81
+2025-11-04 08:55:16,585 - INFO - Log message 82
+2025-11-04 08:55:16,586 - INFO - Log message 83
+2025-11-04 08:55:16,586 - INFO - Log message 84
+2025-11-04 08:55:16,586 - INFO - Log message 85
+2025-11-04 08:55:16,586 - INFO - Log message 86
+2025-11-04 08:55:16,586 - INFO - Log message 87
+2025-11-04 08:55:16,586 - INFO - Log message 88
+2025-11-04 08:55:16,586 - INFO - Log message 89
+2025-11-04 08:55:16,586 - INFO - Log message 90
+2025-11-04 08:55:16,586 - INFO - Log message 91
+2025-11-04 08:55:16,586 - INFO - Log message 92
+2025-11-04 08:55:16,588 - INFO - Log message 93
+2025-11-04 08:55:16,588 - INFO - Log message 94
+2025-11-04 08:55:16,588 - INFO - Log message 95
+2025-11-04 08:55:16,589 - INFO - Log message 96
+2025-11-04 08:55:16,589 - INFO - Log message 97
+2025-11-04 08:55:16,589 - INFO - Log message 98
+2025-11-04 08:55:16,589 - INFO - Log message 99
+2025-11-04 09:05:46,709 - multi_handler_app - DEBUG - Debug message (file only)
+2025-11-04 09:05:46,709 - multi_handler_app - INFO - Info message (console + file)
+2025-11-04 09:05:46,709 - multi_handler_app - ERROR - Error message (console + file)
+2025-11-04 09:12:58,789 - my_app - INFO - Application started
+2025-11-04 09:13:46,456 - my_app - INFO - Application initialized
